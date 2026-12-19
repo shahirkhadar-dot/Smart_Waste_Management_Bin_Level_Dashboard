@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoTrack | Smart Waste Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">♻</div><div><h1>EcoTrack</h1><p>SMART WASTE MANAGEMENT</p></div></div>
+    <div class="top-meta"><span class="live-dot"></span> DEMO SYSTEM <span id="clock">--:--:--</span></div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div><p class="eyebrow">CLEANER SPACES · SMARTER COLLECTION</p><h2>Waste monitoring<br><em>made intelligent.</em></h2>
+      <p class="hero-copy">Monitor bin capacity, identify collection priorities and keep your campus or community cleaner.</p></div>
+      <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="bin-illustration"><div class="bin-lid"></div><div class="bin-body"><span>♻</span><small>ECO BIN</small></div></div><div class="leaf leaf-a">✦</div><div class="leaf leaf-b">✧</div></div>
+    </section>
+
+    <section class="section-heading"><div><p class="eyebrow">LIVE OVERVIEW</p><h3>Collection dashboard</h3></div><span class="updated">● Sample sensor data</span></section>
+    <section class="summary-grid">
+      <article class="stat-card"><div class="stat-icon green">▣</div><p>Total monitored bins</p><strong id="totalBins">04</strong><small>Across demo locations</small></article>
+      <article class="stat-card"><div class="stat-icon amber">◒</div><p>Need attention</p><strong id="attention">02</strong><small>Above 80% capacity</small></article>
+      <article class="stat-card"><div class="stat-icon coral">♧</div><p>Average fill level</p><strong id="average">61%</strong><small>All monitored bins</small></article>
+      <article class="stat-card"><div class="stat-icon blue">✓</div><p>Collection status</p><strong class="status-word">Active</strong><small>Demo monitoring enabled</small></article>
+    </section>
+
+    <section class="content-grid">
+      <div class="panel bins-panel">
+        <div class="panel-head"><div><p class="eyebrow">SENSOR NETWORK</p><h3>Bin status</h3></div><span class="pill">4 locations</span></div>
+        <div id="binList" class="bin-list"></div>
+      </div>
+      <div class="panel priority-panel">
+        <div class="panel-head"><div><p class="eyebrow">ACTION CENTRE</p><h3>Collection alerts</h3></div><span class="alert-count" id="alertCount">2</span></div>
+        <div id="alerts" class="alerts"></div>
+        <div class="tip"><span>✦</span><div><b>Smart collection tip</b><p>Prioritize bins marked “Full” to reduce overflow risk.</p></div></div>
+      </div>
+    </section>
+
+    <section class="panel analytics">
+      <div class="panel-head"><div><p class="eyebrow">CAPACITY INSIGHTS</p><h3>Fill level comparison</h3></div><span class="pill">Current readings</span></div>
+      <div id="bars" class="bars"></div>
+    </section>
+
+    <footer><span>ECOTRACK · STUDENT IOT PROJECT</span><span>Ultrasonic bin-level monitoring concept</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
